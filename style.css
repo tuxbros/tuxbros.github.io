@@ -51,8 +51,12 @@ body {
 }
 
 .logo {
-  display: inline-flex;
+  display: block;
   flex-shrink: 0;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px #7c5cff55, 0 8px 32px #7c5cff40;
 }
 
 h1 {
