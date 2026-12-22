@@ -98,6 +98,10 @@ h2 {
   box-shadow: var(--shadow);
 }
 
+.card + .card {
+  margin-top: 16px;
+}
+
 .card:hover {
   background: var(--card-hover);
   border-color: #3a3a4c;
