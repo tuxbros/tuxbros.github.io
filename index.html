@@ -3,173 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Small, fast apps for the Xfce desktop — by Tux Bros.">
-  <meta name="theme-color" content="#101018">
-  <title>Tux Bros — small, fast apps for Xfce</title>
+  <meta name="description" content="Small, fast desktop apps for Debian &amp; Xfce — by Tux Bros.">
+  <meta name="theme-color" content="#14161e">
+  <title>Tux Bros — small, fast desktop apps for Debian &amp; Xfce</title>
   <link rel="icon" href="tux-bros.jpg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="page">
     <header class="hero">
-      <div class="brand">
-        <img class="logo" src="tux-bros.jpg" width="96" height="96" alt="Tux Bros: two penguin bosses">
-        <h1>Tux Bros</h1>
-      </div>
-      <p class="tagline">Small, fast apps for the Xfce desktop — by Tux Bros</p>
+      <img class="logo" src="tux-bros.jpg" width="120" height="120" alt="Tux Bros logo">
+      <h1>Tux Bros</h1>
+      <p class="tagline">Small, fast desktop apps for Debian &amp; Xfce.</p>
+      <ul class="badges"><li>6 Open-Source Apps</li><li>.deb Ready</li><li>MIT License</li></ul>
+      <a class="btn btn-primary btn-lg" href="https://github.com/tuxbros">View on GitHub</a>
     </header>
-
     <main>
-      <section class="apps" aria-labelledby="apps-heading">
-        <h2 id="apps-heading">Apps</h2>
-        <p class="lead">A collection of small, focused apps for the Xfce desktop.</p>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <circle cx="24" cy="26" r="14" fill="none" stroke="#7c5cff" stroke-width="3"/>
-              <path d="M24 26 L24 14" stroke="#7c5cff" stroke-width="3" stroke-linecap="round"/>
-              <path d="M24 26 L33 22" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="24" cy="26" r="3" fill="#7c5cff"/>
-              <path d="M13 13 A18 18 0 0 1 35 13" fill="none" stroke="#7c5cff" stroke-width="3" stroke-linecap="round"/>
-            </svg>
+      <section aria-labelledby="apps-heading">
+        <h2 id="apps-heading">The apps</h2>
+        <p class="lead">Focused tools that start instantly, look great and stay out of your way.</p>
+        <div class="grid">
+      <article class="card">
+        <button class="shot" data-full="screenshots/brodash.png" aria-label="Enlarge BroDash screenshot">
+          <img src="screenshots/brodash.png" alt="BroDash screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroDash</h3><span class="tag">GTK3 · Monitor</span></div>
+          <p>CPU, RAM and temperature at a glance in a tiny, tidy window. Light on resources, with a few clean themes.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/dashboard/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/dashboard">Source</a>
           </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/dashboard">BroDash</a></h3>
-            <p>CPU, RAM and temperature at a glance</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/dashboard/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/dashboard">Source</a>
-            </div>
+        </div>
+      </article>
+      <article class="card">
+        <button class="shot" data-full="screenshots/broupdate.png" aria-label="Enlarge BroUpdate screenshot">
+          <img src="screenshots/broupdate.png" alt="BroUpdate screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroUpdate</h3><span class="tag">GTK4 · Updater</span></div>
+          <p>See every pending Debian update, spot security fixes instantly and install them all with one click.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/broupdate/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/broupdate">Source</a>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <circle cx="20" cy="20" r="11" fill="none" stroke="#7c5cff" stroke-width="3"/>
-              <path d="M15 17 A6 6 0 0 1 20 13" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
-              <path d="M28 28 L38 38" stroke="#7c5cff" stroke-width="4" stroke-linecap="round"/>
-            </svg>
+        </div>
+      </article>
+      <article class="card">
+        <button class="shot" data-full="screenshots/brocal.png" aria-label="Enlarge BroCal screenshot">
+          <img src="screenshots/brocal.png" alt="BroCal screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroCal</h3><span class="tag">GTK3 · Xfce Panel</span></div>
+          <p>A beautiful panel calendar with week numbers, quick day notes and frosty seasonal looks.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/brocal/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/brocal">Source</a>
           </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/brodetective">BroDetective</a></h3>
-            <p>Cozy German detective stories with interactive clues and puzzles</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/brodetective/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/brodetective">Source</a>
-            </div>
+        </div>
+      </article>
+      <article class="card">
+        <button class="shot" data-full="screenshots/broterm.png" aria-label="Enlarge BroTerm screenshot">
+          <img src="screenshots/broterm.png" alt="BroTerm screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroTerm</h3><span class="tag">GTK4 · Terminal</span></div>
+          <p>A friendly terminal that turns each command into a tidy card you can copy, rerun or pin.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/broterm/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/broterm">Source</a>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <circle cx="24" cy="24" r="15" fill="none" stroke="#7c5cff" stroke-width="3"/>
-              <path d="M24 15 V29 M18 24 L24 30 L30 24" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M17 34 H31" stroke="#7c5cff" stroke-width="3" stroke-linecap="round"/>
-            </svg>
+        </div>
+      </article>
+      <article class="card">
+        <button class="shot" data-full="screenshots/brosound.png" aria-label="Enlarge BroSound screenshot">
+          <img src="screenshots/brosound.png" alt="BroSound screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroSound</h3><span class="tag">GTK3 · Audio</span></div>
+          <p>Master volume plus per-app sliders, so music, videos and browser tabs each sit at the right level.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/brosound/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/brosound">Source</a>
           </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/broupdate">BroUpdate</a></h3>
-            <p>Clean, modern system updater for Debian and Xfce</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/broupdate/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/broupdate">Source</a>
-            </div>
+        </div>
+      </article>
+      <article class="card">
+        <button class="shot" data-full="screenshots/brodetective.png" aria-label="Enlarge BroDetective screenshot">
+          <img src="screenshots/brodetective.png" alt="BroDetective screenshot" loading="lazy">
+          <span class="zoom">⤢ Click to enlarge</span>
+        </button>
+        <div class="card-body">
+          <div class="title-row"><h3>BroDetective</h3><span class="tag">German Story Game</span></div>
+          <p>Cozy detective stories for practicing German at B1 level, with clues, mini-games and a vocabulary book.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://github.com/tuxbros/brodetective/releases/latest">↓ Download .deb</a>
+            <a class="btn btn-ghost" href="https://github.com/tuxbros/brodetective">Source</a>
           </div>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <rect x="9" y="12" width="30" height="26" rx="5" fill="none" stroke="#7c5cff" stroke-width="3"/>
-              <path d="M9 20 H39 M17 8 V14 M31 8 V14" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
-              <circle cx="18" cy="27" r="2" fill="#c4b5fd"/>
-              <circle cx="24" cy="27" r="2" fill="#7c5cff"/>
-              <circle cx="30" cy="27" r="2" fill="#c4b5fd"/>
-            </svg>
-          </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/brocal">BroCal</a></h3>
-            <p>Frosted calendar popup with notes for the Xfce panel</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/brocal/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/brocal">Source</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <rect x="8" y="11" width="32" height="26" rx="5" fill="none" stroke="#7c5cff" stroke-width="3"/>
-              <path d="M15 20 L21 24 L15 28" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M24 28 H33" stroke="#7c5cff" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/broterm">BroTerm</a></h3>
-            <p>Clean, themed terminal emulator for Debian and Xfce</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/broterm/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/broterm">Source</a>
-            </div>
-          </div>
-        </article>
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 48 48" width="40" height="40">
-              <path d="M10 19 H17 L26 11 V37 L17 29 H10 Z" fill="none" stroke="#7c5cff" stroke-width="3" stroke-linejoin="round"/>
-              <path d="M31 18 A8 8 0 0 1 31 30" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
-              <path d="M35 13 A14 14 0 0 1 35 35" fill="none" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="card-body">
-            <h3><a href="https://github.com/tuxbros/brosound">BroSound</a></h3>
-            <p>Clean volume control and panel icon for Xfce</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://github.com/tuxbros/brosound/releases/latest">
-                <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
-                  <path fill="currentColor" d="M8 12.5a.75.75 0 0 1-.53-.22l-4-4a.75.75 0 1 1 1.06-1.06L7.25 9.94V2a.75.75 0 0 1 1.5 0v7.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-4 4A.75.75 0 0 1 8 12.5zM2 14.25h12a.75.75 0 0 1 0 1.5H2a.75.75 0 0 1 0-1.5z"/>
-                </svg>
-                Download
-              </a>
-              <a class="btn btn-ghost" href="https://github.com/tuxbros/brosound">Source</a>
-            </div>
-          </div>
-        </article>
+        </div>
+      </article>
+        </div>
+      </section>
+      <section class="install" aria-labelledby="install-heading">
+        <h2 id="install-heading">Install in seconds</h2>
+        <p class="lead">Download a <code>.deb</code> from any app above, then run this in the same folder. Works on Debian, Ubuntu, Linux Mint and other Debian-based systems.</p>
+        <div class="cmd"><code id="cmd">sudo apt install ./&lt;package&gt;_all.deb</code><button id="copy" class="btn btn-ghost">Copy</button></div>
       </section>
     </main>
-
-    <footer>
-      <p>© 2026 Tux Bros · <a href="https://github.com/tuxbros/dashboard/blob/main/LICENSE">MIT License</a></p>
-    </footer>
+    <footer>© 2026 Tux Bros · MIT License · BroDetective story assets CC BY-NC-SA 4.0 · <a href="https://github.com/tuxbros">GitHub</a></footer>
   </div>
+  <div id="lightbox" class="lightbox" hidden><img alt=""></div>
+  <script>
+    const lb=document.getElementById('lightbox'),li=lb.querySelector('img');
+    document.querySelectorAll('.shot').forEach(b=>b.addEventListener('click',()=>{li.src=b.dataset.full;li.alt=b.getAttribute('aria-label');lb.hidden=false;}));
+    lb.addEventListener('click',()=>lb.hidden=true);
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});
+    const c=document.getElementById('copy');
+    c.addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('cmd').textContent).then(()=>{c.textContent='Copied!';setTimeout(()=>c.textContent='Copy',1500);});});
+  </script>
 </body>
 </html>
